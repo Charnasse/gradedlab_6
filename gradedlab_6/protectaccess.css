@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    padding: 20px;
+}
+
+form {
+    display: inline-block;
+}
+
+fieldset {
+    border: none;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 6px 8px;
+    align-items: center;
+}
+
+legend {
+    display: none;
+}
+
+.field-label {
+    background-color: #5b9bd5;
+    color: white;
+    font-size: 13px;
+    padding: 4px 10px;
+    white-space: nowrap;
+}
+
+input[type="text"] {
+    background-color: #5b9bd5;
+    border: none;
+    height: 26px;
+    width: 220px;
+    outline: none;
+}
+
+.submit-row {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 2px;
+}
+
+input[type="submit"] {
+    background-color: #5b9bd5;
+    color: white;
+    border: none;
+    padding: 4px 14px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #4a87c0;
+}
